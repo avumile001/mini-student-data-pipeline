@@ -38,3 +38,4 @@ This system simulates how educational institutions store and manage student reco
 - Automate bulk data ingestion
 - Add data transformation layer
 - Deploy to cloud (Azure)
+
