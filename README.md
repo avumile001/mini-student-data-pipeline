@@ -1,6 +1,6 @@
 # Student Data Pipeline Project
 
-## dirOverview
+## Overview
 This project demonstrates a simple end-to-end data pipeline using Python and MySQL. It simulates how data is created, stored, and managed in real-world data engineering systems.
 
 
@@ -13,7 +13,6 @@ This project demonstrates a simple end-to-end data pipeline using Python and MyS
 Python → MySQL Database → SQL Queries
 
 ## Project Structure
-- data/ → JSON dataset
 - scripts/ → Python scripts for database interaction
 - sql/ → Database schema setup
 
